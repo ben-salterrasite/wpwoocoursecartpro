@@ -1,0 +1,348 @@
+body.woocommerce-cart.wccp-cart-active .woocommerce-cart-form,
+body.woocommerce-cart.wccp-cart-active .cart-collaterals {
+	height: 1px !important;
+	left: -99999px !important;
+	opacity: 0 !important;
+	overflow: hidden !important;
+	pointer-events: none !important;
+	position: absolute !important;
+	top: auto !important;
+	width: 1px !important;
+}
+
+.wccp-cart-wrapper {
+	--wccp-border: #dbe5ec;
+	--wccp-card-bg: #ffffff;
+	--wccp-heading: #112138;
+	--wccp-muted: #5c6980;
+	--wccp-surface: linear-gradient(180deg, #f7fbfd 0%, #eef4f7 100%);
+	--wccp-accent: #22669a;
+	--wccp-accent-dark: #1b527c;
+	--wccp-course-link: #e1c154;
+	--wccp-danger: #b42318;
+	display: grid;
+	gap: 24px;
+	margin-bottom: 32px;
+}
+
+.wccp-cart-card {
+	background: var(--wccp-card-bg);
+	border: 1px solid var(--wccp-border);
+	border-radius: 24px;
+	box-shadow: 0 18px 30px rgba(17, 33, 56, 0.08);
+	overflow: hidden;
+}
+
+.wccp-cart-heading {
+	background: var(--wccp-surface);
+	border-bottom: 1px solid var(--wccp-border);
+	padding: 20px 24px;
+}
+
+.wccp-cart-heading h2 {
+	color: var(--wccp-heading);
+	font-size: 24px;
+	line-height: 1.2;
+	margin: 0;
+}
+
+.wccp-table-scroll {
+	overflow-x: auto;
+}
+
+.wccp-products-table,
+.wccp-totals-table {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+.wccp-products-table th,
+.wccp-products-table td,
+.wccp-totals-table th,
+.wccp-totals-table td {
+	border-bottom: 1px solid var(--wccp-border);
+	padding: 18px 24px;
+	text-align: left;
+	vertical-align: middle;
+}
+
+.wccp-products-table thead th {
+	color: var(--wccp-muted);
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+.wccp-image-column-heading {
+	width: 108px;
+}
+
+.wccp-products-table tbody td,
+.wccp-totals-table td,
+.wccp-totals-table th {
+	color: var(--wccp-heading);
+	font-size: 15px;
+}
+
+.wccp-course-image-cell {
+	width: 108px;
+}
+
+.wccp-course-image,
+.wccp-course-image-link img {
+	border-radius: 16px;
+	display: block;
+	height: auto;
+	max-width: 72px;
+	width: 72px;
+}
+
+.wccp-course-image-link {
+	display: inline-flex;
+}
+
+.wccp-course-link {
+	color: var(--wccp-course-link);
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.wccp-course-link:hover,
+.wccp-course-link:focus {
+	color: var(--wccp-course-link);
+	text-decoration: underline;
+}
+
+.wccp-products-table tbody tr:last-child td,
+.wccp-totals-table tbody tr:last-child th,
+.wccp-totals-table tbody tr:last-child td {
+	border-bottom: 0;
+}
+
+.wccp-products-table td:nth-child(6),
+.wccp-products-table td:nth-child(7),
+.wccp-totals-table td {
+	font-weight: 700;
+}
+
+.wccp-cart-card-totals {
+	width: 100%;
+}
+
+.wccp-totals-table th {
+	color: var(--wccp-muted);
+	font-weight: 600;
+	width: 50%;
+}
+
+.wccp-totals-table td {
+	text-align: right;
+}
+
+.wccp-grand-total-row th,
+.wccp-grand-total-row td {
+	font-size: 17px;
+}
+
+.wccp-cart-actions {
+	align-items: center;
+	border-top: 1px solid var(--wccp-border);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	justify-content: flex-end;
+	padding: 20px 24px 24px;
+}
+
+.wccp-cart-button {
+	align-items: center;
+	border: 1px solid transparent;
+	border-radius: 999px;
+	display: inline-flex;
+	font-size: 14px;
+	font-weight: 700;
+	justify-content: center;
+	min-height: 48px;
+	padding: 0 22px;
+	text-decoration: none;
+	transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.wccp-button-icon {
+	display: inline-block;
+	font-size: 19px;
+	font-weight: 700;
+	line-height: 1;
+	margin-right: 8px;
+}
+
+.wccp-cart-button:hover,
+.wccp-cart-button:focus {
+	transform: translateY(-1px);
+}
+
+.wccp-cart-button-primary {
+	background: var(--wccp-accent);
+	color: #ffffff;
+	margin-left: auto;
+}
+
+.wccp-cart-button-primary:hover,
+.wccp-cart-button-primary:focus {
+	background: var(--wccp-accent-dark);
+	color: #ffffff;
+}
+
+.wccp-cart-button-secondary {
+	background: rgba(34, 102, 154, 0.08);
+	border-color: rgba(34, 102, 154, 0.22);
+	color: var(--wccp-accent);
+}
+
+.wccp-cart-button-secondary:hover,
+.wccp-cart-button-secondary:focus {
+	background: rgba(34, 102, 154, 0.14);
+	color: var(--wccp-accent);
+}
+
+.wccp-empty-cart-link {
+	align-items: center;
+	color: var(--wccp-danger);
+	display: inline-flex;
+	font-size: 14px;
+	font-weight: 700;
+	gap: 8px;
+	justify-content: flex-start;
+	text-decoration: none;
+	transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.wccp-empty-cart-link:hover,
+.wccp-empty-cart-link:focus {
+	color: #8e1c14;
+	transform: translateY(-1px);
+}
+
+.wccp-empty-cart-link svg {
+	fill: currentColor;
+	height: 18px;
+	width: 18px;
+}
+
+.wccp-remove-item {
+	align-items: center;
+	border: 1px solid rgba(180, 35, 24, 0.18);
+	border-radius: 999px;
+	color: var(--wccp-danger);
+	display: inline-flex;
+	height: 42px;
+	justify-content: center;
+	text-decoration: none;
+	transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+	width: 42px;
+}
+
+.wccp-remove-item:hover,
+.wccp-remove-item:focus {
+	background: rgba(180, 35, 24, 0.08);
+	color: var(--wccp-danger);
+	transform: translateY(-1px);
+}
+
+.wccp-remove-item.is-loading {
+	opacity: 0.45;
+	pointer-events: none;
+}
+
+.wccp-remove-item svg {
+	fill: currentColor;
+	height: 18px;
+	width: 18px;
+}
+
+@media (max-width: 767px) {
+	.wccp-cart-heading {
+		padding: 18px;
+	}
+
+	.wccp-cart-heading h2 {
+		font-size: 20px;
+	}
+
+	.wccp-products-table thead {
+		display: none;
+	}
+
+	.wccp-products-table,
+	.wccp-products-table tbody,
+	.wccp-products-table tr,
+	.wccp-products-table td {
+		display: block;
+		width: 100%;
+	}
+
+	.wccp-products-table tr {
+		border-bottom: 1px solid var(--wccp-border);
+		padding: 10px 0;
+	}
+
+	.wccp-products-table td {
+		border-bottom: 0;
+		display: flex;
+		gap: 16px;
+		justify-content: space-between;
+		padding: 10px 18px;
+	}
+
+	.wccp-products-table td.wccp-course-image-cell {
+		align-items: center;
+	}
+
+	.wccp-products-table td.wccp-course-image-cell::before {
+		content: none;
+		display: none;
+	}
+
+	.wccp-products-table td::before {
+		color: var(--wccp-muted);
+		content: attr(data-label);
+		flex: 0 0 44%;
+		font-size: 12px;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+	}
+
+	.wccp-course-image,
+	.wccp-course-image-link img {
+		max-width: 64px;
+		width: 64px;
+	}
+
+	.wccp-cart-card-totals {
+		max-width: none;
+	}
+
+	.wccp-totals-table th,
+	.wccp-totals-table td {
+		padding: 16px 18px;
+	}
+
+	.wccp-cart-actions {
+		align-items: stretch;
+		flex-direction: column;
+		padding: 18px;
+	}
+
+	.wccp-cart-button,
+	.wccp-cart-button-primary {
+		margin-left: 0;
+		width: 100%;
+	}
+
+	.wccp-empty-cart-link {
+		align-self: flex-start;
+	}
+}
